@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+}
+
+
+/* Header */
+
+.outer {
+    width: 100%;
+    max-width: 1200px;
+    height: 100px;
+    margin: 10px auto;
+    background-color: black;
+    color: white;
+    box-sizing: border-box;
+}
+
+.menu:hover {
+    color: aqua;
+    cursor: pointer;
+}
+
+
+/* Products */
+
+.products {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+/* Product box */
+
+.box {
+    display: inline-block;
+    width: 250px;
+    height: 400px;
+    margin: 40px 20px;
+    border: 4px solid black;
+    vertical-align: top;
+    white-space: normal;
+    box-sizing: border-box;
+}
+
+.box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.description {
+    color: black;
+    margin: 10px;
+    font-size: 15px;
+}
+
+.box:hover {
+    background-color: cornflowerblue;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* Order button */
+
+.box button {
+    background-color: black;
+    color: white;
+    font-size: medium;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+/* Contact */
+
+.contact {
+    width: 100%;
+    max-width: 1290px;
+    height: 180px;
+    background-color: black;
+    margin: 20px auto;
+    color: white;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+
+/* Form */
+
+.form-row {
+    margin-bottom: 8px;
+}
+
+.form-row input {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* Send button */
+
+.send {
+    background-color: yellow;
+    color: black;
+    width: 90%;
+    max-width: 400px;
+    cursor: pointer;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .outer {
+        height: auto;
+        min-height: 100px;
+        margin: 0;
+        padding: 15px 5px;
+    }
+
+    .outer h1 {
+        font-size: 24px;
+    }
+
+    .box {
+        display: block;
+        width: 250px;
+        margin: 30px auto;
+    }
+
+    .contact {
+        width: 100%;
+        height: auto;
+        min-height: 180px;
+        margin: 20px 0;
+    }
+
+}
